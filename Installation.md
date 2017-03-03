@@ -10,5 +10,5 @@ Steps for installation:
 
 3. Copying of files into that folder.
 
-Actually these steps are enough to run the project. If not, please contact <ilia.shilov@yandex.ru>. Testing of portability is not yet done.
+Actually these steps are enough to run the project. If not, please contact ilia.shilov@yandex.ru. Testing of portability is not yet done.
  
