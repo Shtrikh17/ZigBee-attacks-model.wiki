@@ -4,7 +4,9 @@ The package is to be used "as it is". Name for the main folder (ZigBee02) was ch
 
 Steps for installation:
 1. Installation of OMNeT++ simulation environment;
+
 2. Creation of folder for own projects;
+
 3. Copying of files into that folder.
 
 Actually these steps are enough to run the project. If not, please contact <ilia.shilov@yandex.ru>. Testing of portability is not yet done.
