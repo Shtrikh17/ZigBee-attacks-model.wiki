@@ -1,0 +1,2 @@
+1. For study of Flood attack it's necessary to uncomment line with precise period generation for attacking node: Flood differs from denial-of-sleep by higher rate of packet generation;
+2. It's recommended to set collector period according to average package generation period. Most appropriate periods are 5T, 10T, 60T and 360T. It's worth to mention that set of objects has to be representative. Thus it's necessary to collect at least 200-500 objects. 360T is an exception - about 150 objects are enough.
