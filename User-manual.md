@@ -26,3 +26,9 @@ Still distinct implementations for these networks exist. Later they are to be co
 For every network there are multiple types of nodes which implement a certain type of malware behavior. A list of such nodes is given in section with descriptions of reviewed attacks.
 
 There is a node of special type - collector node. It is used to collect statistical information according to [feature set] (https://github.com/Shtrikh17/ZigBee-attacks-model/blob/master/Feature%20set.pdf).
+
+## Types of attacks
+
+The model is capable of simulating several types of attacks
+
+###
