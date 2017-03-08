@@ -69,29 +69,29 @@ There are multiple pre-defined models of attacks. For every attack listed above 
 
 ## Common features
 1. **.delay - a delay before transfer of packet;
-2. **.node_name.address - addresses of nodes - **should not be modified!**;
+2. **.node_name.address - addresses of nodes - _should not be modified!_;
 3. **.packet_generation_period - expectation for normal distribution;
 4. **.dev_packet_generation_period - standard deviation for normal distribution;
 5. **.packet_size_parametr_geometric - parameter for geometric distribution (which defines size of packet in frames);
 6. **.numRFDs - number of RFDs in PAN: actually each node represents PAN of router and several RFDs - it is possible to have up to 10 RFDs inside of such PAN;
-7. **.numNodes - number of nodes in network - **it HAS to be correct, otherwise model will fail**;
+7. **.numNodes - number of nodes in network - _it HAS to be correct, otherwise model will fail_;
 8. **.collector.period - period for package generation.
 
 ## Denial of sleep
-**.attack_address - address for attack;
-**.attack_pan - PAN address for attack.
+1. **.attack_address - address for attack;
+2. **.attack_pan - PAN address for attack.
 
 ## Selective forward and repeated transmission
-**.select_period - period for packet selection;
-**.select_address - address for selection;
-**.select_pan - PAN for selection;
-**.repeat_period - period for repeat.
+1. **.select_period - period for packet selection;
+2. **.select_address - address for selection;
+3. **.select_pan - PAN for selection;
+4. **.repeat_period - period for repeat.
 
 ## Spoofing
-**.spoof_period - period of spoofed packets;
-**.spoof_address - address for attack;
-**.spoof_pan - PAN address for attack.
+1. **.spoof_period - period of spoofed packets;
+2. **.spoof_address - address for attack;
+3. **.spoof_pan - PAN address for attack.
 
 ## Wormhole
-**.wormhole_period - period for packet duplication;
-**wormhole_node.my_num - system variable, has to be 1 for one wormhole node and 2 for another.
+1. **.wormhole_period - period for packet duplication;
+2. **.wormhole_node.my_num - system variable, has to be 1 for one wormhole node and 2 for another.
