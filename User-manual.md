@@ -7,7 +7,6 @@ This manual contains brief description of how the model should be used.
 The model, like any other model in OMNeT++ simulator, consists of three main parts:
 
 1. NED files;
-
 2. C++ files;
 
 3. Configuration files.
