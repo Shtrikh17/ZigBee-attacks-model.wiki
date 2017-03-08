@@ -35,6 +35,10 @@ Actually this layer is not simulated. The model is used to study attacks on wire
 ### Network topology is stable
 Neither new nodes enter the network and nor some nodes leave it. The reason is simple: change of topology (same as change of frequency characteristics) leads to change of statistical information, which prevents data mining methods from accurate working. In further researches such a behavior may be added to the model. But those works would demand mathematical rationale for model stadiness or even modification of feature set.
 ### Stochastics in network modelling
-sss
-
+Stochastic parameters are used in this model:
+1. All addresses (by default) are chosen from a uniform distribution (an exception is described later);
+2. Packet generation period for every node is defined by normal distribution (expectation and standard deviation are controlled by modeller);
+3. Number of frames inside of packet is defined by geometric distribution (parameter is controlled by modeller).
 ## Types of attacks
+Following attacks are possible to be simulated:
+1. 
