@@ -68,14 +68,14 @@ Still there is second possible type of network: a determined network. Among atta
 There are multiple pre-defined models of attacks. For every attack listed above there are NED files for both possible topologies and for various number of nodes. Thus to use the model it's enough to modify omnetpp.ini files.
 
 ## Common features
-**.delay - a delay before transfer of packet;
-**.node_name.address - addresses of nodes - _should not be modified!_;
-**.packet_generation_period - expectation for normal distribution;
-**.dev_packet_generation_period - standard deviation for normal distribution;
-**.packet_size_parametr_geometric - parameter for geometric distribution (which defines size of packet in frames);
-**.numRFDs - number of RFDs in PAN: actually each node represents PAN of router and several RFDs - it is possible to have up to 10 RFDs inside of such PAN;
-**.numNodes - number of nodes in network - _it HAS to be correct, otherwise model will fail_;
-**.collector.period - period for package generation.
+1. **.delay - a delay before transfer of packet;
+2. **.node_name.address - addresses of nodes - _should not be modified!_;
+3. **.packet_generation_period - expectation for normal distribution;
+4. **.dev_packet_generation_period - standard deviation for normal distribution;
+5. **.packet_size_parametr_geometric - parameter for geometric distribution (which defines size of packet in frames);
+6. **.numRFDs - number of RFDs in PAN: actually each node represents PAN of router and several RFDs - it is possible to have up to 10 RFDs inside of such PAN;
+7. **.numNodes - number of nodes in network - _it HAS to be correct, otherwise model will fail_;
+8. **.collector.period - period for package generation.
 
 ## Denial of sleep
 **.attack_address - address for attack;
