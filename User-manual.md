@@ -1,5 +1,3 @@
-# User manual
-
 This manual contains brief description of how the model should be used.
 
 ## Model structure
