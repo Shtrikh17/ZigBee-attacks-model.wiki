@@ -65,4 +65,7 @@ Still there is second possible type of network: a determined network. Among atta
 14. wormhole - two nodes are connected by high-rate channel and duplicate some packets.
 
 # Model usage
+There are multiple pre-defined models of attacks. For every attack listed above there are NED files for both possible topologies and for various number of nodes. Thus to use the model it's enough to modify omnetpp.ini files.
 
+## Common features
+**.delay - a delay before transfer of packet;
