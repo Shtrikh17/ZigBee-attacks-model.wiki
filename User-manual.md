@@ -69,12 +69,12 @@ There are multiple pre-defined models of attacks. For every attack listed above 
 
 ## Common features
 1. **.delay - a delay before transfer of packet;
-2. **.node_name.address - addresses of nodes - _should not be modified!_;
+2. **.node_name.address - addresses of nodes - **should not be modified!**;
 3. **.packet_generation_period - expectation for normal distribution;
 4. **.dev_packet_generation_period - standard deviation for normal distribution;
 5. **.packet_size_parametr_geometric - parameter for geometric distribution (which defines size of packet in frames);
 6. **.numRFDs - number of RFDs in PAN: actually each node represents PAN of router and several RFDs - it is possible to have up to 10 RFDs inside of such PAN;
-7. **.numNodes - number of nodes in network - _it HAS to be correct, otherwise model will fail_;
+7. **.numNodes - number of nodes in network - **it HAS to be correct, otherwise model will fail**;
 8. **.collector.period - period for package generation.
 
 ## Denial of sleep
